@@ -1,0 +1,60 @@
+cff-version: 1.2.0
+message: >-
+  If you use this code or the derived data, please cite both the article
+  (preferred-citation) and this repository.
+type: software
+title: >-
+  uscp-trunk-landmarks: analysis code for markerless estimation of trunk
+  landmarks in children with unilateral spastic cerebral palsy
+authors:
+  - family-names: Domènech-Garcia
+    given-names: Georgina
+    affiliation: Universitat Internacional de Catalunya (UIC Barcelona); Fundació Aspace Catalunya
+  - family-names: Mengual
+    given-names: Itziar
+    affiliation: Universitat Internacional de Catalunya (UIC Barcelona)
+  - family-names: Marimon
+    given-names: Xavier
+    affiliation: Universitat Politècnica de Catalunya (UPC-BarcelonaTech); Institute for Research and Innovation in Health (IRIS)
+  - family-names: Carrasco-Uribarren
+    given-names: Andoni
+    affiliation: Universitat Internacional de Catalunya (UIC Barcelona)
+  - family-names: Portela
+    given-names: Alejandro
+    affiliation: Universitat Internacional de Catalunya (UIC Barcelona)
+  - family-names: Bagur-Calafat
+    given-names: Caritat
+    affiliation: Universitat Internacional de Catalunya (UIC Barcelona)
+repository-code: "https://github.com/xavierMarimon/uscp-trunk-landmarks"
+license: MIT
+version: 1.0.0
+date-released: "2026-08-25"
+keywords:
+  - cerebral palsy
+  - markerless motion capture
+  - pose estimation
+  - DeepLabCut
+  - trunk compensation
+  - pediatric rehabilitation
+preferred-citation:
+  type: article
+  title: >-
+    Toward deep-learning-based markerless estimation of trunk landmarks in
+    children with unilateral spastic cerebral palsy: a cross-sectional
+    agreement study with expert annotation
+  authors:
+    - family-names: Domènech-Garcia
+      given-names: Georgina
+    - family-names: Mengual
+      given-names: Itziar
+    - family-names: Marimon
+      given-names: Xavier
+    - family-names: Carrasco-Uribarren
+      given-names: Andoni
+    - family-names: Portela
+      given-names: Alejandro
+    - family-names: Bagur-Calafat
+      given-names: Caritat
+  journal: Pediatric Research
+  year: 2026
+  notes: Submitted; citation will be updated upon publication.
