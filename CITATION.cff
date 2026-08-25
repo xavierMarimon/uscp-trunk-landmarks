@@ -4,8 +4,8 @@ message: >-
   (preferred-citation) and this repository.
 type: software
 title: >-
-  uscp-trunk-landmarks: analysis code for markerless estimation of trunk
-  landmarks in children with unilateral spastic cerebral palsy
+  uscp-trunk-landmarks: analysis code for markerless trunk kinematic
+  estimation in pediatric unilateral spastic cerebral palsy
 authors:
   - family-names: Domènech-Garcia
     given-names: Georgina
@@ -39,9 +39,8 @@ keywords:
 preferred-citation:
   type: article
   title: >-
-    Toward deep-learning-based markerless estimation of trunk landmarks in
-    children with unilateral spastic cerebral palsy: a cross-sectional
-    agreement study with expert annotation
+    Toward markerless trunk kinematic estimation in pediatric unilateral
+    spastic cerebral palsy: an agreement study
   authors:
     - family-names: Domènech-Garcia
       given-names: Georgina

@@ -2,7 +2,7 @@
 
 Analysis code and derived data for the manuscript:
 
-> **Toward deep-learning-based markerless estimation of trunk landmarks in children with unilateral spastic cerebral palsy: a cross-sectional agreement study with expert annotation.**
+> **Toward markerless trunk kinematic estimation in pediatric unilateral spastic cerebral palsy: an agreement study.**
 > Domènech-Garcia G, Mengual I, Marimon X, Carrasco-Uribarren A, Portela A, Bagur-Calafat C. *Submitted.*
 
 The study compares a DeepLabCut (ResNet-50) markerless pipeline and semi-automatic tracking (Kinovea 0.9.5) against frame-by-frame expert annotation of five posterior trunk landmarks (C7, right/left scapular base, right/left posterior superior iliac spine) in 84 videos from fourteen children (seven with USCP, seven with neurotypical development), and characterises the spatial organisation of the tracked coordinates with highest-density regions and 95 % covariance confidence ellipses.
